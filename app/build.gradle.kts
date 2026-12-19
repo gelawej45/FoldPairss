@@ -1,23 +1,7 @@
-plugins {
-    id("com.android.application")
-    id("org.jetbrains.kotlin.android")
-}
-
-android {
-    namespace = "com.ornek.foldpairs"
-    compileSdk = 34
-
-    defaultConfig {
-        applicationId = "com.ornek.foldpairs"
-        minSdk = 26
-        targetSdk = 34
-        versionCode = 1
-        versionName = "1.0"
-    }
-
-    compileOptions {
-        sourceCompatibility = JavaVersion.VERSION_17
-        targetCompatibility = JavaVersion.VERSION_17
-    }
-    kotlinOptions { jvmTarget = "17" }
-}
+| 1 | `app/build.gradle.kts` |
+| 2 | `app/src/main/java/com/ornek/foldpairs/PairWidgetProvider.kt` |
+| 3 | `app/src/main/java/com/ornek/foldpairs/SplitLauncherActivity.kt` |
+| 4 | `app/src/main/res/layout/widget_pairs.xml` |
+| 5 | `app/src/main/res/xml/pair_widget_info.xml` |
+| 6 | `app/src/main/res/drawable/bg_widget.xml` |
+| 7 | `app/src/main/res/drawable/bg_tile.xml` |
