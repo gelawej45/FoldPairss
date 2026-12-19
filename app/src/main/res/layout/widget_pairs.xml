@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="12dp"
+    android:background="@drawable/bg_widget">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="⚡ HIZLI ÇİFTLER"
+        android:textColor="#FFFFFF"
+        android:textSize="15sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="8dp" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:orientation="horizontal">
+
+        <LinearLayout android:id="@+id/tile1"
+            android:layout_width="0dp" android:layout_height="match_parent"
+            android:layout_weight="1" android:layout_margin="4dp"
+            android:orientation="vertical" android:gravity="center"
+            android:background="@drawable/bg_tile">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="▶️ + 💬" android:textSize="22sp" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="YouTube + WA" android:textColor="#DDDDDD" android:textSize="12sp" />
+        </LinearLayout>
+
+        <LinearLayout android:id="@+id/tile2"
+            android:layout_width="0dp" android:layout_height="match_parent"
+            android:layout_weight="1" android:layout_margin="4dp"
+            android:orientation="vertical" android:gravity="center"
+            android:background="@drawable/bg_tile">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="📧 + 📅" android:textSize="22sp" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Mail + Takvim" android:textColor="#DDDDDD" android:textSize="12sp" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:orientation="horizontal">
+
+        <LinearLayout android:id="@+id/tile3"
+            android:layout_width="0dp" android:layout_height="match_parent"
+            android:layout_weight="1" android:layout_margin="4dp"
+            android:orientation="vertical" android:gravity="center"
+            android:background="@drawable/bg_tile">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="🗺 + 🎵" android:textSize="22sp" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Harita + Müzik" android:textColor="#DDDDDD" android:textSize="12sp" />
+        </LinearLayout>
+
+        <LinearLayout android:id="@+id/tile4"
+            android:layout_width="0dp" android:layout_height="match_parent"
+            android:layout_weight="1" android:layout_margin="4dp"
+            android:orientation="vertical" android:gravity="center"
+            android:background="@drawable/bg_tile">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="📝 + 🌐" android:textSize="22sp" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Not + Chrome" android:textColor="#DDDDDD" android:textSize="12sp" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>
